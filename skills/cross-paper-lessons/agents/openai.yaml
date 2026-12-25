@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨论文经验总结"
+  short_description: "从多篇论文的修订与范文中提炼可核查、有例外条件的个人经验"
+  default_prompt: "请用 $cross-paper-lessons 对照多篇论文的版本与反馈，按论文家族去重并提炼候选检查项。"

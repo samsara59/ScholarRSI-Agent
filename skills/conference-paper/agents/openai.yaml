@@ -1,0 +1,4 @@
+interface:
+  display_name: "会议论文投稿"
+  short_description: "根据目标会议组织研究论证和实验，核查投稿要求并逐条回复审稿意见"
+  default_prompt: "请用 $conference-paper 检查会议稿的实验依据和审稿风险，注明待核对的投稿要求。"

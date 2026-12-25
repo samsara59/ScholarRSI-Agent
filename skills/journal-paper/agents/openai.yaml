@@ -1,0 +1,4 @@
+interface:
+  display_name: "期刊投稿与返修"
+  short_description: "对照期刊要求核对文章类型、会议扩展稿和投稿信，逐轮处理编辑与审稿意见"
+  default_prompt: "请用 $journal-paper 逐条核对编辑决定、回复草稿与返修稿，列出仍需补充的证据。"

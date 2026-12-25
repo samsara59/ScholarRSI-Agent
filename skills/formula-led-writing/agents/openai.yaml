@@ -1,0 +1,4 @@
+interface:
+  display_name: "用主公式组织论文"
+  short_description: "从主公式定位创新，逐项核对引言、方法、证明与实验能否支持结论"
+  default_prompt: "使用 $formula-led-writing，找出论文的主公式，并把每处创新对应到论证、推导和可证伪实验。"

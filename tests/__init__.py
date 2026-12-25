@@ -1,0 +1,1 @@
+"""ScholarRSI regression test package."""

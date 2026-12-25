@@ -1,0 +1,4 @@
+interface:
+  display_name: "博士论文统稿"
+  short_description: "整合多项研究的贡献与证据，梳理学位论文章节逻辑并准备答辩"
+  default_prompt: "请用 $dissertation-synthesis 核对各章贡献与来源论文，列出证据缺口和优先修改项。"
